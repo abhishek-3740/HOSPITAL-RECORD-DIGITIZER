@@ -1,0 +1,9 @@
+.env
+__pycache__/
+images/
+testing.py
+check.ipynb
+Book1.xlsx
+
+# Ignore data folders to prevent uploading sensitive patient records
+data/
